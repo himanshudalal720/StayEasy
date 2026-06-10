@@ -1,0 +1,32 @@
+================================================================================
+  STAYEASY - HOTEL BOOKING SYSTEM
+  MICROSERVICES BACKEND PROJECT DOCUMENTATION
+================================================================================
+  Technology  : .NET 8 Web API
+  Architecture: Clean Architecture + Layered Microservices
+  Database    : SQL Server (EF Core Code First)
+  Messaging   : RabbitMQ (Topic Exchange)
+  Pattern     : Choreography-based Saga
+  Gateway     : Ocelot API Gateway
+  Auth        : JWT Bearer Tokens + BCrypt
+================================================================================
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+1.  Solution Overview
+2.  Project Structure
+3.  Service Port Reference
+4.  Database Reference
+5.  SharedKernel (Messaging Library)
+6.  API Gateway (Ocelot)
+7.  Identity Service
+8.  Catalog Service
+9.  Booking Service
+10. Admin Service
+11. RabbitMQ Event Flow
+12. Saga Pattern Implementation
+13. JWT Security
+14. Design Patterns Used
+15. API Endpoints Reference
+================================================================================

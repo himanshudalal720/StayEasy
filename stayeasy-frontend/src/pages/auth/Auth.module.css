@@ -1,0 +1,64 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: var(--shadow-lg);
+}
+.header { text-align: center; margin-bottom: 28px; }
+.logo { font-size: 40px; color: var(--primary); margin-bottom: 12px; }
+.title { font-size: 24px; font-weight: 800; color: var(--gray-800); margin-bottom: 6px; }
+.subtitle { font-size: 14px; color: var(--gray-500); }
+.form { display: flex; flex-direction: column; gap: 16px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 13px; font-weight: 600; color: var(--gray-700); }
+.input {
+  padding: 11px 14px;
+  border: 1.5px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--gray-800);
+  transition: border-color 0.2s;
+  width: 100%;
+  background: var(--gray-50);
+}
+.input:focus { outline: none; border-color: var(--primary); background: white; }
+.passWrapper { position: relative; }
+.passWrapper .input { padding-right: 44px; }
+.eyeBtn {
+  position: absolute;
+  right: 12px; top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--gray-400);
+  font-size: 16px;
+  padding: 4px;
+}
+.eyeBtn:hover { color: var(--gray-600); }
+.submitBtn {
+  background: var(--primary);
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 4px;
+  transition: background 0.2s;
+}
+.submitBtn:hover:not(:disabled) { background: var(--primary-light); }
+.submitBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+.footer { text-align: center; margin-top: 20px; font-size: 14px; color: var(--gray-500); }
+.link { color: var(--primary); font-weight: 600; cursor: pointer; }
+.link:hover { text-decoration: underline; }

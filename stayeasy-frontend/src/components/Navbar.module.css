@@ -1,0 +1,206 @@
+.nav {
+  background: var(--primary);
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+.brandIcon { font-size: 26px; color: var(--accent-light); }
+.links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.link {
+  color: rgba(255,255,255,0.85);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+.link:hover { background: rgba(255,255,255,0.12); color: white; }
+.cartLink {
+  position: relative;
+  color: rgba(255,255,255,0.85);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 18px;
+  transition: all 0.2s;
+}
+.cartLink:hover { background: rgba(255,255,255,0.12); color: white; }
+.badge {
+  position: absolute;
+  top: 2px; right: 2px;
+  background: var(--accent);
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.userMenu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.1);
+  padding: 6px 14px;
+  border-radius: 50px;
+  color: white;
+}
+.userIcon { font-size: 14px; opacity: 0.8; }
+.userName { font-size: 13px; font-weight: 500; }
+.logoutBtn {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.7);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+.logoutBtn:hover { color: white; background: rgba(255,255,255,0.1); }
+.authLinks { display: flex; gap: 8px; }
+.loginBtn {
+  color: rgba(255,255,255,0.85);
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+.loginBtn:hover { background: rgba(255,255,255,0.12); color: white; }
+.signupBtn {
+  background: var(--accent);
+  color: white;
+  padding: 8px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.signupBtn:hover { background: var(--accent-light); }
+
+/* ── User Dropdown ─────────────────────────────────────────── */
+.userDropWrapper { position: relative; }
+
+.userMenuBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 7px 14px;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.userMenuBtn:hover { background: rgba(255,255,255,0.2); }
+
+.chevron {
+  font-size: 11px;
+  opacity: 0.8;
+  transition: transform 0.2s;
+}
+.chevronUp { transform: rotate(180deg); }
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  min-width: 220px;
+  z-index: 999;
+  overflow: hidden;
+  border: 1px solid var(--gray-200);
+  animation: fadeDown 0.15s ease;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.dropHeader {
+  padding: 10px 16px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--gray-50);
+}
+
+.dropItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.dropLabel {
+  font-size: 12px;
+  color: var(--gray-400);
+  font-weight: 500;
+}
+
+.dropValue {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.dropDivider {
+  height: 1px;
+  background: var(--gray-200);
+  margin: 4px 0;
+}
+
+.dropLogout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 16px;
+  background: none;
+  border: none;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.dropLogout:hover { background: #fee2e2; }
